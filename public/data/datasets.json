@@ -1,0 +1,597 @@
+[
+  {
+    "id": "ads",
+    "data": {
+      "description": "Spend and Meta-counted purchases per campaign, copied from Ads Manager.",
+      "edit": {
+        "at": "2026-12-17T10:55:00Z",
+        "via": "claude"
+      },
+      "schedule": "Updated by Rafi each working day from Ads Manager and the Khazenly portal, which have no live connection.",
+      "source": {
+        "format": "csv",
+        "kind": "file",
+        "name": "ads.csv"
+      },
+      "staleAfterHours": 72,
+      "title": "Ad spend by campaign",
+      "updated": {
+        "at": "2026-12-17T10:55:00Z",
+        "by": "Rafi (Claude)"
+      }
+    },
+    "updatedAt": "2026-12-17T10:39:30.121851Z"
+  },
+  {
+    "id": "content_choices",
+    "data": {
+      "description": "Approved, Not approved or Use later, chosen by Zeina under each image on the Content tab.",
+      "source": {
+        "kind": "store",
+        "path": "data/content/choices"
+      },
+      "title": "Zeina's image choices"
+    },
+    "updatedAt": "2026-11-23T17:21:57.153692Z"
+  },
+  {
+    "id": "content_credits",
+    "data": {
+      "description": "Credits left on the Higgsfield account, read from Higgsfield at the time shown.",
+      "schedule": "Updated by Rafi after each image.",
+      "source": {
+        "format": "csv",
+        "kind": "file",
+        "name": "content_credits.csv"
+      },
+      "staleAfterHours": 72,
+      "title": "Higgsfield credits",
+      "updated": {
+        "at": "2026-11-24T12:35:00Z",
+        "by": "Rafi (Claude)"
+      }
+    },
+    "updatedAt": "2026-11-24T12:34:41.281126Z"
+  },
+  {
+    "id": "content_plan",
+    "data": {
+      "description": "The 4 planned moments for each outfit (Arrive, Move, Pause, Back) with pose, face, racket, framing and the image that fills it.",
+      "schedule": "Changed only when Zeina changes the plan; Rafi links each new image to its moment.",
+      "source": {
+        "format": "csv",
+        "kind": "file",
+        "name": "content_plan.csv"
+      },
+      "staleAfterHours": 720,
+      "title": "Black Friday Edit shoot plan",
+      "updated": {
+        "at": "2026-11-24T12:35:00Z",
+        "by": "Rafi (Claude)"
+      }
+    },
+    "updatedAt": "2026-11-24T12:34:41.272304Z"
+  },
+  {
+    "id": "content_rules",
+    "data": {
+      "description": "The story, styling and rules every Black Friday Edit image follows, as set by Zeina.",
+      "schedule": "Changed only when Zeina changes the direction.",
+      "source": {
+        "format": "csv",
+        "kind": "file",
+        "name": "content_rules.csv"
+      },
+      "staleAfterHours": 720,
+      "title": "Content direction",
+      "updated": {
+        "at": "2026-11-24T12:35:00Z",
+        "by": "Rafi (Claude)"
+      }
+    },
+    "updatedAt": "2026-11-24T12:34:41.289347Z"
+  },
+  {
+    "id": "content_shots",
+    "data": {
+      "description": "One row per AI image: outfit, pose, angle, expression, sneaker, racket and whether Zeina approved it.",
+      "edit": {
+        "at": "2026-11-26T14:10:00Z",
+        "via": "claude"
+      },
+      "schedule": "Updated by Rafi after every image is made or reviewed.",
+      "source": {
+        "format": "csv",
+        "kind": "file",
+        "name": "content_shots.csv"
+      },
+      "staleAfterHours": 72,
+      "title": "Black Friday Edit shoot log",
+      "updated": {
+        "at": "2026-11-26T14:10:00Z",
+        "by": "Rafi (Claude)"
+      }
+    },
+    "updatedAt": "2026-11-26T14:01:20.735124Z"
+  },
+  {
+    "id": "insights",
+    "data": {
+      "description": "Checked findings from all sources, each with what to improve and its source.",
+      "edit": {
+        "at": "2026-12-17T10:55:00Z",
+        "via": "claude"
+      },
+      "schedule": "Updated by Rafi each working day from the Khazenly portal, Ads Manager and Instagram, which have no live connection.",
+      "source": {
+        "format": "csv",
+        "kind": "file",
+        "name": "insights.csv"
+      },
+      "staleAfterHours": 168,
+      "title": "Findings and improvements",
+      "updated": {
+        "at": "2026-12-17T10:55:00Z",
+        "by": "Rafi (Claude)"
+      }
+    },
+    "updatedAt": "2026-12-17T10:39:30.102649Z"
+  },
+  {
+    "id": "inventory",
+    "data": {
+      "description": "Pieces in stock for every active product, colour and size, read live from Shopify.",
+      "edit": {
+        "at": "2026-11-12T15:00:08Z",
+        "via": "claude"
+      },
+      "langs": {
+        "query": "graphql"
+      },
+      "source": {
+        "args": {
+          "query": "{ products(first: 50, query: \"status:active\") { nodes { title totalInventory variants(first: 20) { nodes { title sku inventoryQuantity } } } } }"
+        },
+        "connector": "Shopify",
+        "kind": "call",
+        "tool": "graphql_query"
+      },
+      "title": "Stock per colour and size"
+    },
+    "updatedAt": "2026-11-12T15:00:25.085492Z"
+  },
+  {
+    "id": "khazenly",
+    "data": {
+      "description": "Each order's latest status in the Khazenly portal, copied by hand.",
+      "edit": {
+        "at": "2026-12-17T10:55:00Z",
+        "via": "claude"
+      },
+      "schedule": "Updated by Rafi each working day from the Khazenly portal, Ads Manager and Instagram, which have no live connection.",
+      "source": {
+        "format": "csv",
+        "kind": "file",
+        "name": "khazenly.csv"
+      },
+      "staleAfterHours": 72,
+      "title": "Khazenly order status",
+      "updated": {
+        "at": "2026-12-17T10:55:00Z",
+        "by": "Rafi (Claude)"
+      }
+    },
+    "updatedAt": "2026-12-17T10:39:30.084696Z"
+  },
+  {
+    "id": "khz_log",
+    "data": {
+      "description": "One row per day: whether the daily Khazenly check ran, and what it found.",
+      "edit": {
+        "at": "2026-12-17T10:55:00Z",
+        "via": "claude"
+      },
+      "schedule": "Updated by Rafi each working day from the Khazenly portal, Ads Manager and Instagram, which have no live connection.",
+      "source": {
+        "format": "csv",
+        "kind": "file",
+        "name": "khz_log.csv"
+      },
+      "staleAfterHours": 72,
+      "title": "Khazenly check log",
+      "updated": {
+        "at": "2026-12-17T10:55:00Z",
+        "by": "Rafi (Claude)"
+      }
+    },
+    "updatedAt": "2026-12-17T10:39:30.089289Z"
+  },
+  {
+    "id": "khz_requests",
+    "data": {
+      "description": "Requests still waiting at Khazenly or on Zeina.",
+      "edit": {
+        "at": "2026-12-17T10:55:00Z",
+        "via": "claude"
+      },
+      "schedule": "Updated by Rafi each working day from the Khazenly portal, Ads Manager and Instagram, which have no live connection.",
+      "source": {
+        "format": "csv",
+        "kind": "file",
+        "name": "khz_requests.csv"
+      },
+      "staleAfterHours": 72,
+      "title": "Open Khazenly requests",
+      "updated": {
+        "at": "2026-12-17T10:55:00Z",
+        "by": "Rafi (Claude)"
+      }
+    },
+    "updatedAt": "2026-12-17T10:39:30.093874Z"
+  },
+  {
+    "id": "moves",
+    "data": {
+      "description": "The three most important things for Zeina to do today, set by Rafi from the daily checks.",
+      "edit": {
+        "at": "2026-12-17T10:55:00Z",
+        "via": "claude"
+      },
+      "schedule": "Updated by Rafi each working day.",
+      "source": {
+        "format": "csv",
+        "kind": "file",
+        "name": "moves.csv"
+      },
+      "staleAfterHours": 48,
+      "title": "Today's moves",
+      "updated": {
+        "at": "2026-12-17T10:55:00Z",
+        "by": "Rafi (Claude)"
+      }
+    },
+    "updatedAt": "2026-12-17T10:39:30.098442Z"
+  },
+  {
+    "id": "ops_audit",
+    "data": {
+      "description": "One row per block of Karim's daily routine: what Rafi found for that day in Shopify, the Khazenly portal and Gmail.",
+      "edit": {
+        "at": "2026-12-17T10:55:00Z",
+        "via": "claude"
+      },
+      "schedule": "Updated by Rafi each morning for the day before.",
+      "source": {
+        "format": "csv",
+        "kind": "file",
+        "name": "ops_audit.csv"
+      },
+      "staleAfterHours": 48,
+      "title": "Karim's routine, checked by Rafi",
+      "updated": {
+        "at": "2026-12-17T10:55:00Z",
+        "by": "Rafi (Claude)"
+      }
+    },
+    "updatedAt": "2026-12-17T10:39:30.112389Z"
+  },
+  {
+    "id": "ops_calls",
+    "data": {
+      "description": "Karim's to-do: failed and returned deliveries to call, returns and exchanges to chase with Sara, and late orders. From the Khazenly portal, Shopify and Karim's call notes. No phone numbers or names: Karim reads them on the Shopify order. EGP 0 = a return or exchange, not counted in the total.",
+      "edit": {
+        "at": "2026-12-17T10:55:00Z",
+        "via": "claude"
+      },
+      "schedule": "Updated by Rafi each morning, and when Zeina asks.",
+      "source": {
+        "format": "csv",
+        "kind": "file",
+        "name": "ops_calls.csv"
+      },
+      "staleAfterHours": 36,
+      "title": "Karim's call list",
+      "updated": {
+        "at": "2026-12-17T10:55:00Z",
+        "by": "Rafi (Claude)"
+      }
+    },
+    "updatedAt": "2026-12-17T10:39:30.107492Z"
+  },
+  {
+    "id": "ops_checks",
+    "data": {
+      "description": "Each block of the daily routine Karim ticks on the page, with his note and the time he saved it.",
+      "source": {
+        "kind": "store",
+        "path": "data/ops/checks"
+      },
+      "title": "Karim's checklist ticks"
+    },
+    "updatedAt": "2026-12-10T13:13:48.362457Z"
+  },
+  {
+    "id": "ops_kpis",
+    "data": {
+      "description": "Daily operations KPIs worked out by Rafi from Shopify, the Khazenly portal and Gmail, with targets from Karim's ops manual.",
+      "edit": {
+        "at": "2026-12-17T10:55:00Z",
+        "via": "claude"
+      },
+      "schedule": "Updated by Rafi each morning for the day before.",
+      "source": {
+        "format": "csv",
+        "kind": "file",
+        "name": "ops_kpis.csv"
+      },
+      "staleAfterHours": 48,
+      "title": "Ops KPIs per day",
+      "updated": {
+        "at": "2026-12-17T10:55:00Z",
+        "by": "Rafi (Claude)"
+      }
+    },
+    "updatedAt": "2026-12-17T10:39:30.117332Z"
+  },
+  {
+    "id": "ops_notes",
+    "data": {
+      "description": "One row per call Karim logs: order, result, why it wasn't delivered, new delivery day and his note.",
+      "source": {
+        "kind": "store",
+        "path": "data/ops/call_notes"
+      },
+      "title": "Karim's call notes"
+    },
+    "updatedAt": "2026-12-10T16:43:04.036093Z"
+  },
+  {
+    "id": "order_sources",
+    "data": {
+      "description": "Every Shopify order since 1 Oct 2026 with the tagged link (UTM), landing page and visit data Shopify recorded for the buyer.",
+      "edit": {
+        "at": "2026-12-10T20:05:00Z",
+        "via": "claude"
+      },
+      "langs": {
+        "query": "graphql"
+      },
+      "source": {
+        "args": {
+          "query": "{ orders(first: 100, sortKey: CREATED_AT, reverse: true, query: \"created_at:>=2026-10-01\") { nodes { name createdAt test tags cancelledAt currentTotalPriceSet { shopMoney { amount } } customer { numberOfOrders } customerJourneySummary { customerOrderIndex daysToConversion firstVisit { source landingPage utmParameters { source medium campaign content } } lastVisit { source landingPage utmParameters { source medium campaign content } } } } } }"
+        },
+        "connector": "Shopify",
+        "kind": "call",
+        "tool": "graphql_query"
+      },
+      "title": "Where each order came from"
+    },
+    "updatedAt": "2026-12-10T20:07:03.052414Z"
+  },
+  {
+    "id": "orders",
+    "data": {
+      "description": "Every ZAMO order since 1 May 2026, read live from Shopify.",
+      "edit": {
+        "at": "2026-12-10T20:05:00Z",
+        "via": "claude"
+      },
+      "langs": {
+        "query": "graphql"
+      },
+      "source": {
+        "args": {
+          "query": "{ orders(first: 100, sortKey: CREATED_AT, reverse: true, query: \"created_at:>=2026-05-01\") { nodes { name createdAt test tags displayFinancialStatus displayFulfillmentStatus cancelledAt totalPriceSet { shopMoney { amount } } customerJourneySummary { lastVisit { source utmParameters { source medium } } } lineItems(first: 10) { nodes { sku title variantTitle quantity } } } } }"
+        },
+        "connector": "Shopify",
+        "kind": "call",
+        "tool": "graphql_query"
+      },
+      "title": "Shopify orders since May"
+    },
+    "updatedAt": "2026-12-10T20:07:03.042709Z"
+  },
+  {
+    "id": "payouts",
+    "data": {
+      "description": "Each payout Khazenly sends (cash collected minus its fees), copied from the Khazenly portal and checked order by order against Shopify.",
+      "edit": {
+        "at": "2026-12-16T09:45:00Z",
+        "via": "claude"
+      },
+      "schedule": "Updated by Rafi each day from the Khazenly portal, which has no live connection.",
+      "source": {
+        "format": "csv",
+        "kind": "file",
+        "name": "payouts.csv"
+      },
+      "staleAfterHours": 72,
+      "title": "Khazenly payouts",
+      "updated": {
+        "at": "2026-12-16T09:45:00Z",
+        "by": "Rafi (Claude)"
+      }
+    },
+    "updatedAt": "2026-12-16T09:28:10.007193Z"
+  },
+  {
+    "id": "reels",
+    "data": {
+      "description": "Plays, likes and comments on the latest reels of both accounts, from vidIQ.",
+      "edit": {
+        "at": "2026-12-10T12:40:00Z",
+        "via": "claude"
+      },
+      "schedule": "Updated by Rafi each working day from the Khazenly portal, Ads Manager and Instagram, which have no live connection.",
+      "source": {
+        "format": "csv",
+        "kind": "file",
+        "name": "reels.csv"
+      },
+      "staleAfterHours": 168,
+      "title": "Latest reels",
+      "updated": {
+        "at": "2026-12-10T12:40:00Z",
+        "by": "Rafi (Claude)"
+      }
+    },
+    "updatedAt": "2026-12-10T12:39:28.796676Z"
+  },
+  {
+    "id": "sessions_daily",
+    "data": {
+      "description": "Visits, add-to-cart, checkout and orders per day, last 180 days.",
+      "edit": {
+        "at": "2026-12-04T21:00:00Z",
+        "via": "claude"
+      },
+      "langs": {
+        "query": "graphql"
+      },
+      "source": {
+        "args": {
+          "query": "{ shopifyqlQuery(query: \"FROM sessions SHOW sessions, sessions_with_cart_additions, sessions_that_reached_checkout, sessions_that_completed_checkout TIMESERIES day SINCE -180d UNTIL today\") { parseErrors tableData { columns { name dataType } rows } } }"
+        },
+        "connector": "Shopify",
+        "kind": "call",
+        "tool": "graphql_query"
+      },
+      "title": "Website visits per day"
+    },
+    "updatedAt": "2026-12-04T23:02:12.132104Z"
+  },
+  {
+    "id": "social",
+    "data": {
+      "description": "Followers, posts and latest reel date for @zeinatamo and @zamo.world, from vidIQ.",
+      "edit": {
+        "at": "2026-12-10T12:40:00Z",
+        "via": "claude"
+      },
+      "schedule": "Updated by Rafi each working day from the Khazenly portal, Ads Manager and Instagram, which have no live connection.",
+      "source": {
+        "format": "csv",
+        "kind": "file",
+        "name": "social.csv"
+      },
+      "staleAfterHours": 168,
+      "title": "Instagram accounts",
+      "updated": {
+        "at": "2026-12-10T12:40:00Z",
+        "by": "Rafi (Claude)"
+      }
+    },
+    "updatedAt": "2026-12-10T12:39:28.788752Z"
+  },
+  {
+    "id": "stock",
+    "data": {
+      "description": "Items where Shopify and Khazenly stock disagree, from the daily Khazenly check.",
+      "edit": {
+        "at": "2026-12-16T09:45:00Z",
+        "via": "claude"
+      },
+      "schedule": "Updated by Rafi each working day from Ads Manager and the Khazenly portal, which have no live connection.",
+      "source": {
+        "format": "csv",
+        "kind": "file",
+        "name": "stock_check.csv"
+      },
+      "staleAfterHours": 72,
+      "title": "Stock differences",
+      "updated": {
+        "at": "2026-12-16T09:45:00Z",
+        "by": "Rafi (Claude)"
+      }
+    },
+    "updatedAt": "2026-12-16T09:28:09.962897Z"
+  },
+  {
+    "id": "story_links",
+    "data": {
+      "description": "One tagged link per planned Black Friday story (utm_campaign bf2026), each pointing at a live zamoworld.com page.",
+      "schedule": "Made by Rafi from the Black Friday content plan; updated when the story plan changes.",
+      "source": {
+        "format": "csv",
+        "kind": "file",
+        "name": "story_links.csv"
+      },
+      "staleAfterHours": 720,
+      "title": "Black Friday story links",
+      "updated": {
+        "at": "2026-11-24T11:00:00Z",
+        "by": "Rafi (Claude)"
+      }
+    },
+    "updatedAt": "2026-11-24T10:25:18.402141Z"
+  },
+  {
+    "id": "top_products",
+    "data": {
+      "description": "Net pieces sold and net sales per product over the last 90 days.",
+      "edit": {
+        "at": "2026-12-04T21:00:00Z",
+        "via": "claude"
+      },
+      "langs": {
+        "query": "graphql"
+      },
+      "source": {
+        "args": {
+          "query": "{ shopifyqlQuery(query: \"FROM sales SHOW net_items_sold, net_sales GROUP BY product_title SINCE -90d UNTIL today ORDER BY net_sales DESC LIMIT 15\") { parseErrors tableData { columns { name dataType } rows } } }"
+        },
+        "connector": "Shopify",
+        "kind": "call",
+        "tool": "graphql_query"
+      },
+      "title": "Best sellers, 90 days"
+    },
+    "updatedAt": "2026-12-04T23:02:12.139487Z"
+  },
+  {
+    "id": "traffic",
+    "data": {
+      "description": "Visits, add-to-cart, checkout and orders by where visitors came from, last 30 days.",
+      "edit": {
+        "at": "2026-12-04T21:00:00Z",
+        "via": "claude"
+      },
+      "langs": {
+        "query": "graphql"
+      },
+      "source": {
+        "args": {
+          "query": "{ shopifyqlQuery(query: \"FROM sessions SHOW sessions, sessions_with_cart_additions, sessions_that_reached_checkout, sessions_that_completed_checkout GROUP BY referrer_source, utm_medium SINCE -30d UNTIL today ORDER BY sessions DESC\") { parseErrors tableData { columns { name dataType } rows } } }"
+        },
+        "connector": "Shopify",
+        "kind": "call",
+        "tool": "graphql_query"
+      },
+      "title": "Visits by source"
+    },
+    "updatedAt": "2026-12-04T23:02:12.146414Z"
+  },
+  {
+    "id": "weekly_sales",
+    "data": {
+      "description": "Shopify's sales report: orders, gross, net sales and returns per week, last 26 weeks.",
+      "edit": {
+        "at": "2026-12-04T21:00:00Z",
+        "via": "claude"
+      },
+      "langs": {
+        "query": "graphql"
+      },
+      "source": {
+        "args": {
+          "query": "{ shopifyqlQuery(query: \"FROM sales SHOW orders, gross_sales, net_sales, returns TIMESERIES week SINCE -26w UNTIL today\") { parseErrors tableData { columns { name dataType } rows } } }"
+        },
+        "connector": "Shopify",
+        "kind": "call",
+        "tool": "graphql_query"
+      },
+      "title": "Weekly sales"
+    },
+    "updatedAt": "2026-12-04T23:02:12.153683Z"
+  }
+]

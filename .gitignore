@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.DS_Store
+
+# Live data holds customer orders: keep it out of git unless the repo is private and you mean to.
+public/data/live/
+public/data/csv/*.csv

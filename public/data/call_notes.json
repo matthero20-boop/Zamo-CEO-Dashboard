@@ -1,0 +1,2277 @@
+[
+  {
+    "id": "huh4q6i61cwwjuwk6s8d",
+    "data": {
+      "at": "2026-12-11T12:40:02.123Z",
+      "date": "2026-12-11",
+      "new_day": "2026-12-13",
+      "note": "Was in Funeral , Advised to be , Client Advised to book new delivery date  on sunday and to be notified ahead of the new deilvery",
+      "order": "#1142",
+      "reason": "Not home",
+      "result": "Reached: will receive"
+    },
+    "updatedAt": "2026-12-11T12:40:02.071488Z"
+  },
+  {
+    "id": "kqsgc4tygtqlon14av2h",
+    "data": {
+      "at": "2026-12-11T12:42:40.619Z",
+      "date": "2026-12-11",
+      "new_day": "",
+      "note": "",
+      "order": "#1120",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-11T12:42:40.535398Z"
+  },
+  {
+    "id": "ndesf41a257d0vekwtr4",
+    "data": {
+      "at": "2026-12-11T13:05:12.157Z",
+      "date": "2026-12-11",
+      "new_day": "",
+      "note": "",
+      "order": "#1136",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-11T13:05:12.038457Z"
+  },
+  {
+    "id": "y4lg5yosx5s5e1wx086i",
+    "data": {
+      "at": "2026-12-11T13:10:25.289Z",
+      "date": "2026-12-11",
+      "new_day": "2026-12-12",
+      "note": "Client claims to have responded on the courier on whatsapp but the courier did not respond , asked to be notified on delivery",
+      "order": "#1127",
+      "reason": "Courier problem",
+      "result": "Reached: will receive"
+    },
+    "updatedAt": "2026-12-11T13:10:25.177826Z"
+  },
+  {
+    "id": "q4w5po2f7qw856d9yd03",
+    "data": {
+      "at": "2026-12-11T13:23:14.650Z",
+      "date": "2026-12-11",
+      "new_day": "",
+      "note": "",
+      "order": "#1138",
+      "reason": "Wanted to open the parcel first",
+      "result": "Reached: wants to cancel"
+    },
+    "updatedAt": "2026-12-11T13:23:14.552231Z"
+  },
+  {
+    "id": "56hdip071b76x6b5vh4j",
+    "data": {
+      "at": "2026-12-11T13:28:29.200Z",
+      "date": "2026-12-11",
+      "new_day": "",
+      "note": "",
+      "order": "#1138",
+      "reason": "Wanted to open the parcel first",
+      "result": "Reached: wants to cancel"
+    },
+    "updatedAt": "2026-12-11T13:28:29.085031Z"
+  },
+  {
+    "id": "k5p5hzn62oma22q3vcac",
+    "data": {
+      "at": "2026-12-11T13:29:00.043Z",
+      "date": "2026-12-11",
+      "new_day": "",
+      "note": "",
+      "order": "#1147",
+      "reason": "Wanted to open the parcel first",
+      "result": "Reached: wants to cancel"
+    },
+    "updatedAt": "2026-12-11T13:28:59.923446Z"
+  },
+  {
+    "id": "75aql4157vv4hsfmpwh2",
+    "data": {
+      "at": "2026-12-11T13:35:47.610Z",
+      "date": "2026-12-11",
+      "new_day": "",
+      "note": "",
+      "order": "#1149",
+      "reason": "Changed her mind",
+      "result": "Reached: wants to cancel"
+    },
+    "updatedAt": "2026-12-11T13:35:47.500638Z"
+  },
+  {
+    "id": "hmxe0u877x5zc5wexebi",
+    "data": {
+      "at": "2026-12-11T13:38:42.021Z",
+      "date": "2026-12-11",
+      "new_day": "",
+      "note": "",
+      "order": "#1144",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-11T13:38:41.897027Z"
+  },
+  {
+    "id": "ckouqlv9stwyfgypobd6",
+    "data": {
+      "at": "2026-12-11T13:55:39.942Z",
+      "date": "2026-12-11",
+      "new_day": "",
+      "note": "undecided, asked for an email reminder of the order before deciding.",
+      "order": "#1135",
+      "reason": "Not known yet",
+      "result": "WhatsApp sent, no reply yet"
+    },
+    "updatedAt": "2026-12-11T13:55:39.826753Z"
+  },
+  {
+    "id": "kpihiff2wc2can30gf0m",
+    "data": {
+      "at": "2026-12-11T14:00:48.975Z",
+      "date": "2026-12-11",
+      "new_day": "",
+      "note": "",
+      "order": "#1141",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-11T14:00:48.884182Z"
+  },
+  {
+    "id": "me234383wb4u2akvzcxu",
+    "data": {
+      "at": "2026-12-11T14:04:00.320Z",
+      "date": "2026-12-11",
+      "new_day": "",
+      "note": "",
+      "order": "#1156",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-11T14:04:00.231406Z"
+  },
+  {
+    "id": "y6jx6t6vmvrqy9gm3b1e",
+    "data": {
+      "at": "2026-12-11T14:05:45.738Z",
+      "date": "2026-12-11",
+      "new_day": "",
+      "note": "",
+      "order": "#1162",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-11T14:05:45.685087Z"
+  },
+  {
+    "id": "ymd5i0rvebyjp4l5bz02",
+    "data": {
+      "at": "2026-12-11T14:08:50.817Z",
+      "date": "2026-12-11",
+      "new_day": "2026-12-20",
+      "note": "Client was not at home , asking sara to reschedule for the new delivery date",
+      "order": "#1146",
+      "reason": "Not home",
+      "result": "Reached: will receive"
+    },
+    "updatedAt": "2026-12-11T14:08:50.732773Z"
+  },
+  {
+    "id": "hnwg6vpc3rg4lseraj2s",
+    "data": {
+      "at": "2026-12-11T14:13:19.741Z",
+      "date": "2026-12-11",
+      "new_day": "2026-12-12",
+      "note": "Customer claims courier didnt call , receiving tommorrow avaliable at 4 pm , contacting sara for re-schedule",
+      "order": "#1174",
+      "reason": "Courier didn't call first",
+      "result": "Reached: will receive"
+    },
+    "updatedAt": "2026-12-11T14:13:19.633314Z"
+  },
+  {
+    "id": "nhpj7syuqrscwhkxnlau",
+    "data": {
+      "at": "2026-12-11T14:15:44.603Z",
+      "date": "2026-12-11",
+      "new_day": "",
+      "note": "",
+      "order": "#1143",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-11T14:15:44.496202Z"
+  },
+  {
+    "id": "qqcdhbpkb0cha1a7tqx7",
+    "data": {
+      "at": "2026-12-11T14:18:11.568Z",
+      "date": "2026-12-11",
+      "new_day": "2026-12-12",
+      "note": "Khazenly Timelien States , Courier didnt call , has been re-scheduled from their sde automatically for Saturday , no need to contact client",
+      "order": "#1158",
+      "reason": "Courier didn't call first",
+      "result": "Reached: will receive"
+    },
+    "updatedAt": "2026-12-11T14:18:11.444715Z"
+  },
+  {
+    "id": "po7eslgwevzwszxn09c4",
+    "data": {
+      "at": "2026-12-11T14:20:17.447Z",
+      "date": "2026-12-11",
+      "new_day": "",
+      "note": "",
+      "order": "#1153",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-11T14:20:17.324763Z"
+  },
+  {
+    "id": "kia1f2kswnn9brac1i5t",
+    "data": {
+      "at": "2026-12-11T14:24:50.227Z",
+      "date": "2026-12-11",
+      "new_day": "2026-12-12",
+      "note": "Client mentions that she wants to receive on Saturday 4-5 pm , contacting sara for adjustment",
+      "order": "#1168",
+      "reason": "Not home",
+      "result": "Reached: will receive"
+    },
+    "updatedAt": "2026-12-11T14:24:50.219764Z"
+  },
+  {
+    "id": "n296yd07g6mbp05g8lk8",
+    "data": {
+      "at": "2026-12-11T14:42:41.477Z",
+      "date": "2026-12-11",
+      "new_day": "",
+      "note": "Courier claims customer didnt want to receive order , Called client ,client wanted to receive it Friday 11/12/2026 , 4pm which is impossible cancelling order",
+      "order": "#1134",
+      "reason": "Other",
+      "result": "Reached: wants to cancel"
+    },
+    "updatedAt": "2026-12-11T14:42:41.462607Z"
+  },
+  {
+    "id": "xx4vmlfqk2g4qkc1n7hd",
+    "data": {
+      "at": "2026-12-11T15:36:15.566Z",
+      "date": "2026-12-11",
+      "new_day": "",
+      "note": "Client called again awaiting for their confirmation",
+      "order": "#1144",
+      "reason": "Other",
+      "result": "Reached: will receive"
+    },
+    "updatedAt": "2026-12-11T15:36:15.433635Z"
+  },
+  {
+    "id": "fjt4yaek9eu7jm2jpt5e",
+    "data": {
+      "at": "2026-12-14T12:29:34.744Z",
+      "date": "2026-12-14",
+      "new_day": "2026-12-14",
+      "note": "out for delviery 14/12/2026 , Awaiting Resolution",
+      "order": "#1158",
+      "reason": "Other",
+      "result": "Reached: new day set"
+    },
+    "updatedAt": "2026-12-14T12:29:34.26021Z"
+  },
+  {
+    "id": "hlakkhqmquv34epmhb6g",
+    "data": {
+      "at": "2026-12-14T12:33:52.023Z",
+      "date": "2026-12-14",
+      "new_day": "2026-12-15",
+      "note": "Customer Mentioned that she would like to receive her item tommorrow on 13/12/2026",
+      "order": "#1193",
+      "reason": "Not known yet",
+      "result": "Reached: will receive"
+    },
+    "updatedAt": "2026-12-14T12:33:51.435145Z"
+  },
+  {
+    "id": "l6wf1jendsqu6lbs7zke",
+    "data": {
+      "at": "2026-12-14T12:45:02.746Z",
+      "date": "2026-12-14",
+      "new_day": "",
+      "note": "",
+      "order": "#1176",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-14T12:45:02.135353Z"
+  },
+  {
+    "id": "7c6mdg956ti5av8wwkj0",
+    "data": {
+      "at": "2026-12-14T12:48:56.873Z",
+      "date": "2026-12-14",
+      "new_day": "",
+      "note": "Called before , Order still being prepared for last dispatch since 10/12/2026 , contacting sara for resolution",
+      "order": "#1127",
+      "reason": "Not known yet",
+      "result": "Reached: will receive"
+    },
+    "updatedAt": "2026-12-14T12:48:56.265166Z"
+  },
+  {
+    "id": "2wc5pxgzozbomatzo9zo",
+    "data": {
+      "at": "2026-12-14T13:23:11.966Z",
+      "date": "2026-12-14",
+      "new_day": "",
+      "note": "order ready for final dispatch , contacting sara for resolution",
+      "order": "#1127",
+      "reason": "Other",
+      "result": "Reached: will receive"
+    },
+    "updatedAt": "2026-12-14T13:23:11.354676Z"
+  },
+  {
+    "id": "iqgvmeoa7f2g6fcjnrwe",
+    "data": {
+      "at": "2026-12-14T13:36:37.336Z",
+      "date": "2026-12-14",
+      "new_day": "",
+      "note": "Return Completed , Cancellation and restock would be from Sara Side",
+      "order": "#1134",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-14T13:36:36.71449Z"
+  },
+  {
+    "id": "2vbi6x57cahyy2vys74o",
+    "data": {
+      "at": "2026-12-14T13:47:57.335Z",
+      "date": "2026-12-14",
+      "new_day": "",
+      "note": "Customer has 3 order #1161 , #1120 , #1119 , Customer has agreed to receive orders #1161 , #1120 , and wants to exchange order  #1119 with a medium size and also add the matching sweatpants size small",
+      "order": "#1120",
+      "reason": "Not known yet",
+      "result": "Reached: will receive"
+    },
+    "updatedAt": "2026-12-14T13:47:56.724819Z"
+  },
+  {
+    "id": "vj0772aic4kimi3rahif",
+    "data": {
+      "at": "2026-12-14T15:10:11.190Z",
+      "date": "2026-12-14",
+      "new_day": "",
+      "note": "Order Rescheduled on khazenly , called customer no response",
+      "order": "#1143",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-14T15:10:10.570062Z"
+  },
+  {
+    "id": "56oiiqvu8te9r7ohv9mo",
+    "data": {
+      "at": "2026-12-14T15:36:32.083Z",
+      "date": "2026-12-14",
+      "new_day": "",
+      "note": "Return completed on Khazenly, no response from the client",
+      "order": "#1162",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-14T15:36:31.453112Z"
+  },
+  {
+    "id": "hhl2oqulvv3t5mqcb2s0",
+    "data": {
+      "at": "2026-12-14T15:39:32.942Z",
+      "date": "2026-12-14",
+      "new_day": "",
+      "note": "No Answer calling tommorrow for follow up",
+      "order": "#1142",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-14T15:39:32.309942Z"
+  },
+  {
+    "id": "xwqbnlsaku3v3cx65ki8",
+    "data": {
+      "at": "2026-12-14T16:21:43.425Z",
+      "date": "2026-12-14",
+      "new_day": "",
+      "note": "Return Compelete , Restocked By khazenly , Order cancelled",
+      "order": "#1136",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-14T16:21:42.784537Z"
+  },
+  {
+    "id": "odnj2kiat3opoi29cu6l",
+    "data": {
+      "at": "2026-12-14T16:25:22.283Z",
+      "date": "2026-12-14",
+      "new_day": "",
+      "note": "Return Compelete , Restocked By khazenly , Order cancelled",
+      "order": "#1156",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-14T16:25:21.654747Z"
+  },
+  {
+    "id": "a02br2rh5y5b5qha8s7i",
+    "data": {
+      "at": "2026-12-14T16:48:16.928Z",
+      "date": "2026-12-14",
+      "new_day": "",
+      "note": "Return Complete , Restocked By khazenly , Order cancelled , Re-ordered for customer , New Order #1206",
+      "order": "#1144",
+      "reason": "Other",
+      "result": "Reached: will receive"
+    },
+    "updatedAt": "2026-12-14T16:48:16.258033Z"
+  },
+  {
+    "id": "xhxozxpbvl3dse1dgemu",
+    "data": {
+      "at": "2026-12-14T16:51:02.355Z",
+      "date": "2026-12-14",
+      "new_day": "",
+      "note": "Return Complete , Restocked By khazenly , Order cancelled",
+      "order": "#1141",
+      "reason": "Changed her mind",
+      "result": "Reached: wants to cancel"
+    },
+    "updatedAt": "2026-12-14T16:51:01.703953Z"
+  },
+  {
+    "id": "t4azv6u1lav6m7qgz9d1",
+    "data": {
+      "at": "2026-12-14T16:54:43.055Z",
+      "date": "2026-12-14",
+      "new_day": "",
+      "note": "Customer ordered a new order #1176 , cancelling #1135",
+      "order": "#1135",
+      "reason": "Other",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-14T16:54:42.39043Z"
+  },
+  {
+    "id": "2ue1030ywecq2cx1ztoc",
+    "data": {
+      "at": "2026-12-14T16:58:25.760Z",
+      "date": "2026-12-14",
+      "new_day": "",
+      "note": "Return Complete , Restocked By khazenly , Order cancelled",
+      "order": "#1138",
+      "reason": "Other",
+      "result": "Reached: wants to cancel"
+    },
+    "updatedAt": "2026-12-14T16:58:25.102964Z"
+  },
+  {
+    "id": "2feixzjj31ljlhfyd9hj",
+    "data": {
+      "at": "2026-12-14T17:00:19.099Z",
+      "date": "2026-12-14",
+      "new_day": "",
+      "note": "Return Complete , Restocked By khazenly , Order cancelled",
+      "order": "#1147",
+      "reason": "Other",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-14T17:00:18.462181Z"
+  },
+  {
+    "id": "3yqyktk737cpba6s9zt5",
+    "data": {
+      "at": "2026-12-14T17:01:08.112Z",
+      "date": "2026-12-14",
+      "new_day": "",
+      "note": "Return Complete , Restocked By khazenly , Order cancelled",
+      "order": "#1149",
+      "reason": "Other",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-14T17:01:07.452335Z"
+  },
+  {
+    "id": "ph6bc3b8n9bg9q9tc61q",
+    "data": {
+      "at": "2026-12-14T17:02:56.446Z",
+      "date": "2026-12-14",
+      "new_day": "",
+      "note": "Order Rady for final Dispatch Checking tommorrow , Order Replaces #1176",
+      "order": "#1176",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-14T17:02:55.806193Z"
+  },
+  {
+    "id": "bqft8bickqe62z1gofgw",
+    "data": {
+      "at": "2026-12-14T17:03:53.365Z",
+      "date": "2026-12-14",
+      "new_day": "",
+      "note": "Order Ready for final Dispatch Checking tommorrow , Order Replaces #1135",
+      "order": "#1176",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-14T17:03:52.722209Z"
+  },
+  {
+    "id": "g00k7ycwxvryym4x3mky",
+    "data": {
+      "at": "2026-12-14T17:06:41.588Z",
+      "date": "2026-12-14",
+      "new_day": "",
+      "note": "All Orders Awaiting delivery checking back tommorrow",
+      "order": "#1182",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-14T17:06:40.927845Z"
+  },
+  {
+    "id": "o369nfm15683gcmkalun",
+    "data": {
+      "at": "2026-12-14T17:14:40.993Z",
+      "date": "2026-12-14",
+      "new_day": "",
+      "note": "All Orders Awaiting delivery checking back tommorrow",
+      "order": "#1185",
+      "reason": "Other",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-14T17:14:40.334377Z"
+  },
+  {
+    "id": "2cuww6ratyhlsehtd474",
+    "data": {
+      "at": "2026-12-14T17:16:49.775Z",
+      "date": "2026-12-14",
+      "new_day": "",
+      "note": "Order Awaiting delivery checking back tommorrow",
+      "order": "#1187",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-14T17:16:49.115742Z"
+  },
+  {
+    "id": "bun3jy6o9jge333sq1i6",
+    "data": {
+      "at": "2026-12-14T17:47:43.883Z",
+      "date": "2026-12-14",
+      "new_day": "",
+      "note": "Order Awaiting delivery checking back tommorrow",
+      "order": "#1189",
+      "reason": "Other",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-14T17:47:43.226416Z"
+  },
+  {
+    "id": "aux6nz89prnlp1w18bda",
+    "data": {
+      "at": "2026-12-14T17:48:57.385Z",
+      "date": "2026-12-14",
+      "new_day": "2026-12-15",
+      "note": "Khazenly notes State , order rescheduled to tommorrow checking back tommorrow",
+      "order": "#1191",
+      "reason": "Other",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-14T17:48:56.734333Z"
+  },
+  {
+    "id": "ktatf0duxosd3nkd9q5g",
+    "data": {
+      "at": "2026-12-14T17:50:52.747Z",
+      "date": "2026-12-14",
+      "new_day": "2026-12-20",
+      "note": "Asking Sara to Withhold any attempts of delivery till the 20th , see on khazenly attempts of delivery",
+      "order": "#1146",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-14T17:50:52.073481Z"
+  },
+  {
+    "id": "pid0mx0v0bwz2ig2daaw",
+    "data": {
+      "at": "2026-12-14T17:51:38.701Z",
+      "date": "2026-12-14",
+      "new_day": "",
+      "note": "All Orders Awaiting delivery checking back tommorrow",
+      "order": "#1183",
+      "reason": "Other",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-14T17:51:38.029071Z"
+  },
+  {
+    "id": "hky1sfk571zkucdpjh8a",
+    "data": {
+      "at": "2026-12-14T17:53:46.604Z",
+      "date": "2026-12-14",
+      "new_day": "",
+      "note": "Amount Confirmed to be EGP 3,800.00 + Shipping Fees",
+      "order": "#1204",
+      "reason": "Other",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-14T17:53:45.944331Z"
+  },
+  {
+    "id": "08kqia6qdvw4aeb92axp",
+    "data": {
+      "at": "2026-12-14T17:55:10.394Z",
+      "date": "2026-12-14",
+      "new_day": "",
+      "note": "Sent to Sara for clarification",
+      "order": "#1195",
+      "reason": "Other",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-14T17:55:09.741554Z"
+  },
+  {
+    "id": "wc9r6u85ue1t2y2q6um6",
+    "data": {
+      "at": "2026-12-14T17:55:56.833Z",
+      "date": "2026-12-14",
+      "new_day": "",
+      "note": "Order is late , checkign with sara",
+      "order": "#1197",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-14T17:55:56.166139Z"
+  },
+  {
+    "id": "kryx8wlwa9zm6841iukk",
+    "data": {
+      "at": "2026-12-14T17:57:49.175Z",
+      "date": "2026-12-14",
+      "new_day": "",
+      "note": "Khazenly cancelled due to lack of payment info  created another khaznely return on KH-ZAMO-09830832 refund value is going to be 2930 , order value + 50 Instapay watch until return is done",
+      "order": "#1113-R1",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-14T17:57:48.510958Z"
+  },
+  {
+    "id": "zu54xuparpstzf1cmndo",
+    "data": {
+      "at": "2026-12-14T17:58:40.415Z",
+      "date": "2026-12-14",
+      "new_day": "",
+      "note": "Return Picked up , check later on warehouse to see which item returned and the item received",
+      "order": "#1116-R1",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-14T17:58:39.722603Z"
+  },
+  {
+    "id": "zydt7gdr67k2x7s42jff",
+    "data": {
+      "at": "2026-12-14T17:59:45.524Z",
+      "date": "2026-12-14",
+      "new_day": "",
+      "note": "Return still on route to warehouse checking tommorrow",
+      "order": "#1157-R1",
+      "reason": "Other",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-14T17:59:44.840533Z"
+  },
+  {
+    "id": "gqau88eyfap1aeuftb02",
+    "data": {
+      "at": "2026-12-14T18:10:50.883Z",
+      "date": "2026-12-14",
+      "new_day": "",
+      "note": "Refund Request to be confirmed on Sara , to refund from our side once the item reaches the stock",
+      "order": "#1139-R1",
+      "reason": "Other",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-14T18:10:50.198267Z"
+  },
+  {
+    "id": "ndfsfpqds1r3i3jj9oiu",
+    "data": {
+      "at": "2026-12-14T18:16:50.443Z",
+      "date": "2026-12-14",
+      "new_day": "",
+      "note": "Sending to Sara to make sure the same exchanges the product",
+      "order": "#1131-EX1",
+      "reason": "Other",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-14T18:16:49.786608Z"
+  },
+  {
+    "id": "ofqc326x6379qywy5zgg",
+    "data": {
+      "at": "2026-12-14T18:21:47.403Z",
+      "date": "2026-12-14",
+      "new_day": "2026-12-15",
+      "note": "Confirmed with CST , Tommorrow is better , informing Sara",
+      "order": "#1159-R1",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-14T18:21:46.709104Z"
+  },
+  {
+    "id": "cnx7cjule50l2m244o1i",
+    "data": {
+      "at": "2026-12-14T18:22:47.041Z",
+      "date": "2026-12-14",
+      "new_day": "",
+      "note": "Sent to Sara for checking",
+      "order": "#1165-R1",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-14T18:22:46.383738Z"
+  },
+  {
+    "id": "yibpfhpc9h9d9y0xaax4",
+    "data": {
+      "at": "2026-12-14T20:21:09.047Z",
+      "date": "2026-12-14",
+      "new_day": "2026-12-15",
+      "note": "Order Rescheduled to Tommorrow , awaiting result",
+      "order": "#1167",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-14T20:21:08.3399Z"
+  },
+  {
+    "id": "kmhnqp3ax53l3e396xej",
+    "data": {
+      "at": "2026-12-14T20:21:55.910Z",
+      "date": "2026-12-14",
+      "new_day": "2026-12-15",
+      "note": "Order Rescheduled to Tommorrow , awaiting result",
+      "order": "#1153",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-14T20:21:55.198645Z"
+  },
+  {
+    "id": "11x0kbjt2i8os2kf443d",
+    "data": {
+      "at": "2026-12-14T20:24:45.231Z",
+      "date": "2026-12-14",
+      "new_day": "",
+      "note": "CST No Response , trying again tommorrow to confirm if CST wants to try again",
+      "order": "#1170",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-14T20:24:44.538172Z"
+  },
+  {
+    "id": "fgrm7vr8v8m1yvxxqz3o",
+    "data": {
+      "at": "2026-12-14T20:25:52.293Z",
+      "date": "2026-12-14",
+      "new_day": "2026-12-15",
+      "note": "Order Rescheduled to Tommorrow , awaiting result",
+      "order": "#1125",
+      "reason": "Other",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-14T20:25:51.581476Z"
+  },
+  {
+    "id": "s7ki0vu5yt4b8nal5n16",
+    "data": {
+      "at": "2026-12-14T20:29:32.313Z",
+      "date": "2026-12-14",
+      "new_day": "",
+      "note": "Return Updated Calling CST Tommorrow to check if she still wants the item",
+      "order": "#1174",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-14T20:29:31.6071Z"
+  },
+  {
+    "id": "ty61uhmxn35gwbg11yhc",
+    "data": {
+      "at": "2026-12-14T20:33:45.270Z",
+      "date": "2026-12-14",
+      "new_day": "",
+      "note": "CST will cancel this order and order #1203 due to no open package",
+      "order": "#1184",
+      "reason": "Wanted to open the parcel first",
+      "result": "Reached: wants to cancel"
+    },
+    "updatedAt": "2026-12-14T20:33:44.5619Z"
+  },
+  {
+    "id": "fb4wtp786oiqd0wn63qt",
+    "data": {
+      "at": "2026-12-15T14:34:49.228Z",
+      "date": "2026-12-15",
+      "new_day": "",
+      "note": "Called CST , Line Busy , Order Ready for final dispatch awaiting details .",
+      "order": "#1153",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-15T14:34:49.472354Z"
+  },
+  {
+    "id": "xkt5c1fnpe55xaoscfpw",
+    "data": {
+      "at": "2026-12-15T14:36:42.334Z",
+      "date": "2026-12-15",
+      "new_day": "",
+      "note": "Called CST , No Answer , Order Ready for final dispatch awaiting details .",
+      "order": "#1167",
+      "reason": "Other",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-15T14:36:42.528058Z"
+  },
+  {
+    "id": "7zq73c9akowgxnrvjuw9",
+    "data": {
+      "at": "2026-12-15T14:44:20.702Z",
+      "date": "2026-12-15",
+      "new_day": "",
+      "note": "Called CST , Line Busy , Order Failed Delivery most probably will return",
+      "order": "#1125",
+      "reason": "Other",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-15T14:44:20.874122Z"
+  },
+  {
+    "id": "sf2hggbo4heq2otnf96f",
+    "data": {
+      "at": "2026-12-15T14:50:17.494Z",
+      "date": "2026-12-15",
+      "new_day": "",
+      "note": "Called CST , Line Busy , Order Ready for final dispatch awaiting details .",
+      "order": "#1170",
+      "reason": "Other",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-15T14:50:17.792365Z"
+  },
+  {
+    "id": "2uftudp21dkzfho4tn1v",
+    "data": {
+      "at": "2026-12-15T15:00:29.626Z",
+      "date": "2026-12-15",
+      "new_day": "",
+      "note": "New Open Policy update informed to the CST , Ordered new order for the same item #1212",
+      "order": "#1158",
+      "reason": "Wanted to open the parcel first",
+      "result": "Reached: will receive"
+    },
+    "updatedAt": "2026-12-15T15:00:29.816919Z"
+  },
+  {
+    "id": "z46hn4kh4bcrhkot2cif",
+    "data": {
+      "at": "2026-12-15T15:02:51.895Z",
+      "date": "2026-12-15",
+      "new_day": "",
+      "note": "No Answer , Order Ready for final dispatch awaiting details .",
+      "order": "#1143",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-15T15:02:52.083366Z"
+  },
+  {
+    "id": "2aroznuvvsnkjrs4gqxq",
+    "data": {
+      "at": "2026-12-15T15:03:56.071Z",
+      "date": "2026-12-15",
+      "new_day": "2026-12-17",
+      "note": "No Call, Order Rescheduled to 17/12/2026 , awaiting result",
+      "order": "#1182",
+      "reason": "Other",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-15T15:03:56.304522Z"
+  },
+  {
+    "id": "09iviurslp6ez6mou2gm",
+    "data": {
+      "at": "2026-12-15T15:10:27.020Z",
+      "date": "2026-12-15",
+      "new_day": "",
+      "note": "New Open Policy update informed to the CST , CST said she will Re-Order",
+      "order": "#1184",
+      "reason": "Wanted to open the parcel first",
+      "result": "Reached: will receive"
+    },
+    "updatedAt": "2026-12-15T15:10:27.261471Z"
+  },
+  {
+    "id": "if8fop8yzbzypc2txh50",
+    "data": {
+      "at": "2026-12-15T15:12:15.974Z",
+      "date": "2026-12-15",
+      "new_day": "",
+      "note": "Number Unavaliable , Order Ready for final dispatch awaiting details .",
+      "order": "#1189",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-15T15:12:16.153307Z"
+  },
+  {
+    "id": "no9wp686pv8drs13jxfh",
+    "data": {
+      "at": "2026-12-15T15:21:22.348Z",
+      "date": "2026-12-15",
+      "new_day": "",
+      "note": "No Call, Order Rescheduled to 17/12/2026 , awaiting result",
+      "order": "#1185",
+      "reason": "Other",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-15T15:21:22.502303Z"
+  },
+  {
+    "id": "t6d57bq7vc1ejyjz4pg9",
+    "data": {
+      "at": "2026-12-15T15:21:58.992Z",
+      "date": "2026-12-15",
+      "new_day": "",
+      "note": "New Open Policy update informed to the CST , Ordered new order for the same item #1215 , Watching this order for return to complete , informing sara to mark this to return to the warehouse",
+      "order": "#1193",
+      "reason": "Wanted to open the parcel first",
+      "result": "Reached: will receive"
+    },
+    "updatedAt": "2026-12-15T15:21:59.149146Z"
+  },
+  {
+    "id": "ybf7mdu2tdhtf1fog4rw",
+    "data": {
+      "at": "2026-12-15T15:34:42.809Z",
+      "date": "2026-12-15",
+      "new_day": "",
+      "note": "Called CST , Confirmed that she still wants the order , Made new order , Order no.1217",
+      "order": "#1127",
+      "reason": "Other: CST didnt answer the Courier",
+      "result": "Reached: will receive"
+    },
+    "updatedAt": "2026-12-15T15:34:42.987734Z"
+  },
+  {
+    "id": "3xvn6sl7lc7ro62bor2n",
+    "data": {
+      "at": "2026-12-15T15:38:21.105Z",
+      "date": "2026-12-15",
+      "new_day": "",
+      "note": "Sent to Sara to Update us on which item has been returned ,  as items of #1119 is supposed to return",
+      "order": "#1120",
+      "reason": "Not known yet",
+      "result": "Other: Return Check"
+    },
+    "updatedAt": "2026-12-15T15:38:21.282718Z"
+  },
+  {
+    "id": "p330dhe4pqlc2clr4rxr",
+    "data": {
+      "at": "2026-12-15T15:52:42.390Z",
+      "date": "2026-12-15",
+      "new_day": "",
+      "note": "New Open Policy update informed to the CST , Ordered new order for the same item #1215 , Informed Sara , Sara will try to push original order for completion , sara will inform us of update to see if we hold the new order or continue it",
+      "order": "#1193",
+      "reason": "Wanted to open the parcel first",
+      "result": "Reached: will receive"
+    },
+    "updatedAt": "2026-12-15T15:52:42.554084Z"
+  },
+  {
+    "id": "bi76v87wd3grkbsp2i1y",
+    "data": {
+      "at": "2026-12-15T15:56:39.611Z",
+      "date": "2026-12-15",
+      "new_day": "",
+      "note": "Called CST , wanted a reminder of the order asked to be sent on Whatsapp , Message Sent , waiting for CST reply",
+      "order": "#1174",
+      "reason": "Not known yet",
+      "result": "Reached: will receive"
+    },
+    "updatedAt": "2026-12-15T15:56:39.786554Z"
+  },
+  {
+    "id": "cogckcuk5s2ntzyx6orw",
+    "data": {
+      "at": "2026-12-15T15:58:16.377Z",
+      "date": "2026-12-15",
+      "new_day": "",
+      "note": "Phone Un-reachable calling Tommorrow to inform of the new open policy",
+      "order": "#1162",
+      "reason": "Wanted to open the parcel first",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-15T15:58:16.546313Z"
+  },
+  {
+    "id": "oxqnkw3vutdq0x1lizul",
+    "data": {
+      "at": "2026-12-15T15:59:16.028Z",
+      "date": "2026-12-15",
+      "new_day": "",
+      "note": "The customer claimed the courier never contacted her for follow-up. She mentioned she will be available next week and will re-order when she is back.",
+      "order": "#1142",
+      "reason": "Courier didn't call first",
+      "result": "Reached: wants to cancel"
+    },
+    "updatedAt": "2026-12-15T15:59:16.199528Z"
+  },
+  {
+    "id": "ujmw4wkqfrqw40kcihp9",
+    "data": {
+      "at": "2026-12-15T16:00:03.636Z",
+      "date": "2026-12-15",
+      "new_day": "",
+      "note": "Order Awaiting delivery checking back tommorrow",
+      "order": "#1187",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-15T16:00:03.799772Z"
+  },
+  {
+    "id": "3lpd0nd4de1a6ubp8jt6",
+    "data": {
+      "at": "2026-12-15T16:01:05.160Z",
+      "date": "2026-12-15",
+      "new_day": "",
+      "note": "Order Awaiting delivery checking back tommorrow",
+      "order": "#1191",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-15T16:01:05.310867Z"
+  },
+  {
+    "id": "voh9s0ocvtxyn6uhav98",
+    "data": {
+      "at": "2026-12-15T16:01:58.591Z",
+      "date": "2026-12-15",
+      "new_day": "",
+      "note": "Order Awaiting delivery checking back tommorrow",
+      "order": "#1176",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-15T16:01:58.756598Z"
+  },
+  {
+    "id": "17yucqdfyxi06bcfqdzj",
+    "data": {
+      "at": "2026-12-15T16:10:07.343Z",
+      "date": "2026-12-15",
+      "new_day": "2026-12-19",
+      "note": "CST informed that she wont be avaliable up until Saturday , Informed Sara about the new date",
+      "order": "#1186",
+      "reason": "Not home",
+      "result": "Reached: will receive"
+    },
+    "updatedAt": "2026-12-15T16:10:07.500969Z"
+  },
+  {
+    "id": "ukzootmdywl0t8gk2yto",
+    "data": {
+      "at": "2026-12-15T16:10:59.270Z",
+      "date": "2026-12-15",
+      "new_day": "",
+      "note": "Order Awaiting delivery checking back tommorrow",
+      "order": "#1194",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-15T16:10:59.490451Z"
+  },
+  {
+    "id": "hicviz3m1svst5ginnej",
+    "data": {
+      "at": "2026-12-15T16:12:53.988Z",
+      "date": "2026-12-15",
+      "new_day": "",
+      "note": "All Orders Awaiting delivery on Thursday , notifying sara about the orders to keep her in loop",
+      "order": "#1183",
+      "reason": "Other: Waiting",
+      "result": "Other: Waiting"
+    },
+    "updatedAt": "2026-12-15T16:12:54.162787Z"
+  },
+  {
+    "id": "zuopi18110suxzwwgla8",
+    "data": {
+      "at": "2026-12-15T16:14:43.501Z",
+      "date": "2026-12-15",
+      "new_day": "",
+      "note": "Withhold any attempts of delivery till the 20th",
+      "order": "#1146",
+      "reason": "Other: Waiting",
+      "result": "Other: Waiting"
+    },
+    "updatedAt": "2026-12-15T16:14:43.660547Z"
+  },
+  {
+    "id": "6h5ohboga9beg10uqx13",
+    "data": {
+      "at": "2026-12-15T16:16:20.229Z",
+      "date": "2026-12-15",
+      "new_day": "",
+      "note": "New Open Policy update informed to the CST , CST said she will Re-Order , Informed Sara to cancel this order",
+      "order": "#1184",
+      "reason": "Wanted to open the parcel first",
+      "result": "Reached: will receive"
+    },
+    "updatedAt": "2026-12-15T16:16:20.397753Z"
+  },
+  {
+    "id": "je36ol0kp2d9xlngrryl",
+    "data": {
+      "at": "2026-12-15T16:16:32.613Z",
+      "date": "2026-12-15",
+      "new_day": "",
+      "note": "New Open Policy update informed to the CST , CST said she will Re-Order , Informed Sara to cancel this order",
+      "order": "#1203",
+      "reason": "Wanted to open the parcel first",
+      "result": "Reached: wants to cancel"
+    },
+    "updatedAt": "2026-12-15T16:16:32.801097Z"
+  },
+  {
+    "id": "rvwn26iezva919rwuao8",
+    "data": {
+      "at": "2026-12-15T16:20:55.406Z",
+      "date": "2026-12-15",
+      "new_day": "",
+      "note": "Amount Confirmed to be EGP 3,800.00 + Shipping Fees , waiting for the old order to return",
+      "order": "#1204",
+      "reason": "Other: Waiting",
+      "result": "Other: Waiting"
+    },
+    "updatedAt": "2026-12-15T16:20:55.579279Z"
+  },
+  {
+    "id": "chtoy451x2alb90e6l86",
+    "data": {
+      "at": "2026-12-15T16:28:12.214Z",
+      "date": "2026-12-15",
+      "new_day": "",
+      "note": "CST Called us on the phone , didnt want to recieve because she cant open the parcel , informed her of the new policy and advised the courier to let her open the parcel to check , will inform sara of the update",
+      "order": "#1176",
+      "reason": "Wanted to open the parcel first",
+      "result": "Reached: will receive"
+    },
+    "updatedAt": "2026-12-15T16:28:12.362127Z"
+  },
+  {
+    "id": "k2norq3kn24wj18wc0lp",
+    "data": {
+      "at": "2026-12-15T16:29:34.460Z",
+      "date": "2026-12-15",
+      "new_day": "",
+      "note": "Order Amount is correct , 2,200 + 80 (shipping fees)",
+      "order": "#1212",
+      "reason": "Other: Admin",
+      "result": "Other: Admin"
+    },
+    "updatedAt": "2026-12-15T16:29:34.61304Z"
+  },
+  {
+    "id": "pw3bvlnt4cpd9oeottf1",
+    "data": {
+      "at": "2026-12-15T20:29:56.907Z",
+      "date": "2026-12-15",
+      "new_day": "",
+      "note": "Sending to sara to confirm sending the item in the same order as the pants",
+      "order": "#1199",
+      "reason": "Other: Sending to sara",
+      "result": "Other: Sending to sara"
+    },
+    "updatedAt": "2026-12-15T20:29:58.540451Z"
+  },
+  {
+    "id": "1ojd0mikpy06xxbg0uzu",
+    "data": {
+      "at": "2026-12-15T20:31:42.534Z",
+      "date": "2026-12-15",
+      "new_day": "",
+      "note": "Not packed , sending to sara for follow up",
+      "order": "#1206",
+      "reason": "Other: Order check",
+      "result": "Other: Order check"
+    },
+    "updatedAt": "2026-12-15T20:31:43.814303Z"
+  },
+  {
+    "id": "rrutc1tu5ebmozvtvlg1",
+    "data": {
+      "at": "2026-12-15T20:34:25.996Z",
+      "date": "2026-12-15",
+      "new_day": "",
+      "note": "Sending sara for confirmation on the COD status and refund is only going to be from our side",
+      "order": "#1113-R1",
+      "reason": "Other: Order check",
+      "result": "Other: Order check"
+    },
+    "updatedAt": "2026-12-15T20:34:27.268213Z"
+  },
+  {
+    "id": "zu19qk80v4mcq7qrrb3s",
+    "data": {
+      "at": "2026-12-15T20:37:26.609Z",
+      "date": "2026-12-15",
+      "new_day": "",
+      "note": "",
+      "order": "#1116-R1",
+      "reason": "Other: Return check",
+      "result": "Other: Return check"
+    },
+    "updatedAt": "2026-12-15T20:37:27.977555Z"
+  },
+  {
+    "id": "t8gtpqnnswawbu01tzub",
+    "data": {
+      "at": "2026-12-15T20:38:28.322Z",
+      "date": "2026-12-15",
+      "new_day": "",
+      "note": "Correction, return order no. Is 1120 , return still in progress , once completed will check with sara",
+      "order": "#1116-R1",
+      "reason": "Other: Return check",
+      "result": "Other: Return check"
+    },
+    "updatedAt": "2026-12-15T20:38:29.616219Z"
+  },
+  {
+    "id": "3d7i6lcdh236bf5k5wkv",
+    "data": {
+      "at": "2026-12-16T00:13:35.603Z",
+      "date": "2026-12-16",
+      "new_day": "",
+      "note": "Return Marked Complete at khazenly , stock has not been added , Please proceed with refund",
+      "order": "#1157-R1",
+      "reason": "Other: Return check",
+      "result": "Other: Return check"
+    },
+    "updatedAt": "2026-12-16T00:13:35.68159Z"
+  },
+  {
+    "id": "xkl546mi6n1u1h2kzz2l",
+    "data": {
+      "at": "2026-12-16T00:15:21.309Z",
+      "date": "2026-12-16",
+      "new_day": "",
+      "note": "Refund picked up  , not returned to the warehouse yet , watching follow up",
+      "order": "#1139-R1",
+      "reason": "Other: Return Request",
+      "result": "Other: Return Request"
+    },
+    "updatedAt": "2026-12-16T00:15:21.381867Z"
+  },
+  {
+    "id": "jluujhttias00t3gha6o",
+    "data": {
+      "at": "2026-12-16T00:16:33.414Z",
+      "date": "2026-12-16",
+      "new_day": "",
+      "note": "Exchange still in process checking tomorrow for updates",
+      "order": "#1131-EX1",
+      "reason": "Other: Exchange check",
+      "result": "Other: Exchange check"
+    },
+    "updatedAt": "2026-12-16T00:16:33.475894Z"
+  },
+  {
+    "id": "cqq9wja2bf08z8x3jpoy",
+    "data": {
+      "at": "2026-12-16T14:23:53.830Z",
+      "date": "2026-12-16",
+      "new_day": "",
+      "note": "Number Unavaliable , Order still out for Delivery , Monitoring",
+      "order": "#1125",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-16T14:23:53.971352Z"
+  },
+  {
+    "id": "qitbn63qos2ptlunpvfn",
+    "data": {
+      "at": "2026-12-16T14:26:16.189Z",
+      "date": "2026-12-16",
+      "new_day": "",
+      "note": "No Answer , Order still out for Delivery , Monitoring",
+      "order": "#1153",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-16T14:26:16.325912Z"
+  },
+  {
+    "id": "rzg5n381z7a4h29b7x31",
+    "data": {
+      "at": "2026-12-16T14:29:37.580Z",
+      "date": "2026-12-16",
+      "new_day": "",
+      "note": "Answered Customer wants to change delivery address to  lake view residence 1 Near and besdies lake town , Informing sara to change the delivery address",
+      "order": "#1167",
+      "reason": "Wrong address or phone",
+      "result": "Reached: will receive"
+    },
+    "updatedAt": "2026-12-16T14:29:37.717239Z"
+  },
+  {
+    "id": "i71662uwjtxc1d4sbbdd",
+    "data": {
+      "at": "2026-12-16T14:31:43.065Z",
+      "date": "2026-12-16",
+      "new_day": "",
+      "note": "#1158 is failed delivery , assuring and following up on the return and letting sara know that #1212 can be delivered",
+      "order": "#1158",
+      "reason": "Other: Delivery Check",
+      "result": "Other: Delivery Check"
+    },
+    "updatedAt": "2026-12-16T14:31:43.200172Z"
+  },
+  {
+    "id": "0u2yurd495qi025qfumw",
+    "data": {
+      "at": "2026-12-16T14:33:53.829Z",
+      "date": "2026-12-16",
+      "new_day": "",
+      "note": "Order out for delivery awaiting more details , if returned , following up on return",
+      "order": "#1143",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-16T14:33:53.956417Z"
+  },
+  {
+    "id": "4a66yq6srnlc8c6i8zyf",
+    "data": {
+      "at": "2026-12-16T14:36:07.645Z",
+      "date": "2026-12-16",
+      "new_day": "",
+      "note": "Line Busy , Following up tomorrow on return and on client feedback",
+      "order": "#1176",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-16T14:36:07.77802Z"
+  },
+  {
+    "id": "ou731x0pev1rcid4hnxy",
+    "data": {
+      "at": "2026-12-16T14:39:26.451Z",
+      "date": "2026-12-16",
+      "new_day": "",
+      "note": "Phone unreachable , Following up for CST Answer & Order Status monitoring tommorrow",
+      "order": "#1194",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-16T14:39:26.596246Z"
+  },
+  {
+    "id": "q5n25fbjnwgkv0ola143",
+    "data": {
+      "at": "2026-12-16T14:41:46.566Z",
+      "date": "2026-12-16",
+      "new_day": "",
+      "note": "CST advised that she will call back later , Following up for CST Answer & Order Status monitoring tommorrow",
+      "order": "#1191",
+      "reason": "Not known yet",
+      "result": "Reached: will receive"
+    },
+    "updatedAt": "2026-12-16T14:41:46.711465Z"
+  },
+  {
+    "id": "6dctyz3p5prb6xloozqm",
+    "data": {
+      "at": "2026-12-16T14:42:52.260Z",
+      "date": "2026-12-16",
+      "new_day": "",
+      "note": "Confirming on Sara that all 3 orders be sent together on Thrusday",
+      "order": "#1182",
+      "reason": "Other: Order Check",
+      "result": "Other: Order Check"
+    },
+    "updatedAt": "2026-12-16T14:42:52.396229Z"
+  },
+  {
+    "id": "vkzveqvn1r31x9jh3iat",
+    "data": {
+      "at": "2026-12-16T14:43:35.804Z",
+      "date": "2026-12-16",
+      "new_day": "",
+      "note": "Confirming on Sara that all 3 orders be sent together on Thrusday",
+      "order": "#1185",
+      "reason": "Other: Order Check",
+      "result": "Other: Order Check"
+    },
+    "updatedAt": "2026-12-16T14:43:35.939393Z"
+  },
+  {
+    "id": "2j4smcssapdal8gmavz8",
+    "data": {
+      "at": "2026-12-16T14:56:01.942Z",
+      "date": "2026-12-16",
+      "new_day": "2026-12-20",
+      "note": "Order Returned and Restocked , Cancelling order on shopify  , Agreed with Client to make a new order same items on 19th to reach her on 20th",
+      "order": "#1146",
+      "reason": "Not home",
+      "result": "Reached: will receive"
+    },
+    "updatedAt": "2026-12-16T14:56:02.075545Z"
+  },
+  {
+    "id": "0g9c99il6a1r24597iku",
+    "data": {
+      "at": "2026-12-16T15:01:43.409Z",
+      "date": "2026-12-16",
+      "new_day": "",
+      "note": "Item Returned and Re-stocked , Cancelling order on shopify ,  CST still wants it , made new order , order no.#1225",
+      "order": "#1170",
+      "reason": "Other: She didnt respond to the courier",
+      "result": "Reached: will receive"
+    },
+    "updatedAt": "2026-12-16T15:01:43.531463Z"
+  },
+  {
+    "id": "6lffyiez984a3kvddhse",
+    "data": {
+      "at": "2026-12-16T15:04:20.069Z",
+      "date": "2026-12-16",
+      "new_day": "",
+      "note": "Return Still in progress since 14th , Sending to Sara to check on the Return",
+      "order": "#1120",
+      "reason": "Other: Return Status",
+      "result": "Other: Return Status"
+    },
+    "updatedAt": "2026-12-16T15:04:20.22009Z"
+  },
+  {
+    "id": "5im17544873c5rae6ugh",
+    "data": {
+      "at": "2026-12-16T15:06:34.132Z",
+      "date": "2026-12-16",
+      "new_day": "",
+      "note": "Order still out for Delivery , Monitoring Updates and Status",
+      "order": "#1189",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-16T15:06:34.256162Z"
+  },
+  {
+    "id": "ad9pp5iks0hnv6ca14wv",
+    "data": {
+      "at": "2026-12-16T15:10:34.140Z",
+      "date": "2026-12-16",
+      "new_day": "",
+      "note": "Waiting to confirm on CST on Dec 18th , Sara informed yesterday about holding order , no update , monitoring order status tommorrow",
+      "order": "#1186",
+      "reason": "Other: Order Status",
+      "result": "Other: Order Status"
+    },
+    "updatedAt": "2026-12-16T15:10:34.273764Z"
+  },
+  {
+    "id": "d4kbh9f7wuitkc1y5mac",
+    "data": {
+      "at": "2026-12-16T15:31:59.044Z",
+      "date": "2026-12-16",
+      "new_day": "",
+      "note": "CST Didnt like the quality of the product , Advised with alternatives and gave link to the website on WP , Possible re-order , Following up on return",
+      "order": "#1193",
+      "reason": "Changed her mind",
+      "result": "Reached: will receive"
+    },
+    "updatedAt": "2026-12-16T15:31:59.198048Z"
+  },
+  {
+    "id": "tyxt03i573h0i2vy53qj",
+    "data": {
+      "at": "2026-12-16T16:13:32.830Z",
+      "date": "2026-12-16",
+      "new_day": "",
+      "note": "CST Claims , Courier forgot the order and didnt deliver , Escalating to Sara , Following up on order status tommorrow",
+      "order": "#1187",
+      "reason": "Courier problem",
+      "result": "Reached: will receive"
+    },
+    "updatedAt": "2026-12-16T16:13:32.960881Z"
+  },
+  {
+    "id": "gr88ixjo073clf1he5be",
+    "data": {
+      "at": "2026-12-16T16:15:24.014Z",
+      "date": "2026-12-16",
+      "new_day": "",
+      "note": "Monitoring order status until Items are back , no new order from the CST",
+      "order": "#1184",
+      "reason": "Other: Order Check",
+      "result": "Other: Order Check"
+    },
+    "updatedAt": "2026-12-16T16:15:24.157739Z"
+  },
+  {
+    "id": "p6pzpzd6j1yj92m8ck88",
+    "data": {
+      "at": "2026-12-16T16:15:56.623Z",
+      "date": "2026-12-16",
+      "new_day": "",
+      "note": "Monitoring order status until Items are back , no new order from the CST",
+      "order": "#1203",
+      "reason": "Other: Order Check",
+      "result": "Other: Order Check"
+    },
+    "updatedAt": "2026-12-16T16:15:56.731447Z"
+  },
+  {
+    "id": "np2et1h212hm5pzhjbux",
+    "data": {
+      "at": "2026-12-16T16:16:30.419Z",
+      "date": "2026-12-16",
+      "new_day": "",
+      "note": "Confirming on Sara that all 3 orders be sent together on Thrusday",
+      "order": "#1183",
+      "reason": "Other: Order Check",
+      "result": "Other: Order Check"
+    },
+    "updatedAt": "2026-12-16T16:16:30.508863Z"
+  },
+  {
+    "id": "dlc1ald2fa1jbrlvlt5l",
+    "data": {
+      "at": "2026-12-16T16:18:05.929Z",
+      "date": "2026-12-16",
+      "new_day": "",
+      "note": "No Response From CST on calls or on whatsapp , Cancelled Order on Shopify",
+      "order": "#1174",
+      "reason": "Other: No Response From CST",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-16T16:18:06.035993Z"
+  },
+  {
+    "id": "4t096enrtix6woss7tcw",
+    "data": {
+      "at": "2026-12-16T16:20:42.240Z",
+      "date": "2026-12-16",
+      "new_day": "",
+      "note": "No response , Calling tommorrow on last time",
+      "order": "#1162",
+      "reason": "Other: Follow up on CST",
+      "result": "Other: Follow up on CST"
+    },
+    "updatedAt": "2026-12-16T16:20:42.344098Z"
+  },
+  {
+    "id": "aiezsmqslzur8qjwzwjw",
+    "data": {
+      "at": "2026-12-16T16:24:45.503Z",
+      "date": "2026-12-16",
+      "new_day": "",
+      "note": "CST No Answer , Sending Sara again for confirmation on order status and the hold up",
+      "order": "#1199",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-16T16:24:45.59716Z"
+  },
+  {
+    "id": "lpapgvrd9xk55xgpaqbc",
+    "data": {
+      "at": "2026-12-16T16:27:02.647Z",
+      "date": "2026-12-16",
+      "new_day": "",
+      "note": "Confirming on Sara Again and checking the hold up",
+      "order": "#1206",
+      "reason": "Other: Order Check",
+      "result": "Other: Order Check"
+    },
+    "updatedAt": "2026-12-16T16:27:02.76524Z"
+  },
+  {
+    "id": "p9rciugs3t1xz5kzlsf5",
+    "data": {
+      "at": "2026-12-16T16:42:14.436Z",
+      "date": "2026-12-16",
+      "new_day": "",
+      "note": "Awaiting Confirmation of #1120/#1119's Return",
+      "order": "#1204",
+      "reason": "Other: Order Check",
+      "result": "Other: Order Check"
+    },
+    "updatedAt": "2026-12-16T16:42:14.566546Z"
+  },
+  {
+    "id": "xe116m7fo1lihl9jwqjy",
+    "data": {
+      "at": "2026-12-16T16:44:07.903Z",
+      "date": "2026-12-16",
+      "new_day": "",
+      "note": "#1212 Can be delivered , informing Sara , monitoring #1158 Return today",
+      "order": "#1212",
+      "reason": "Other: Order Check",
+      "result": "Other: Order Check"
+    },
+    "updatedAt": "2026-12-16T16:44:08.022733Z"
+  },
+  {
+    "id": "a7zu2ngmnt1s7e82vyue",
+    "data": {
+      "at": "2026-12-16T16:45:02.305Z",
+      "date": "2026-12-16",
+      "new_day": "",
+      "note": "Confirmed order is 6500 + 80 Shipping",
+      "order": "#1213",
+      "reason": "Other: Order Check",
+      "result": "Other: Order Check"
+    },
+    "updatedAt": "2026-12-16T16:45:02.402687Z"
+  },
+  {
+    "id": "a3vwbya3b7mrlnpxpof4",
+    "data": {
+      "at": "2026-12-16T16:47:08.067Z",
+      "date": "2026-12-16",
+      "new_day": "",
+      "note": "Return Confirmed today not in warehouse yet , following up till return is complete , advised sara as per zeina's decision that WE will refund the CST our selves , no need to message sara today",
+      "order": "#1159-R1",
+      "reason": "Other: Return Check",
+      "result": "Other: Return Check"
+    },
+    "updatedAt": "2026-12-16T16:47:08.16948Z"
+  },
+  {
+    "id": "3vf7shwaruyiu4wm49fk",
+    "data": {
+      "at": "2026-12-16T16:49:54.579Z",
+      "date": "2026-12-16",
+      "new_day": "",
+      "note": "#1193 has been returned , item not wanted due quality , Messaging sara to cancel this order , following up tommorrow to cancel it on shopify",
+      "order": "#1215",
+      "reason": "Other: Order Check",
+      "result": "Other: Order Check"
+    },
+    "updatedAt": "2026-12-16T16:49:54.704636Z"
+  },
+  {
+    "id": "syszyjw140snnuz7u2n4",
+    "data": {
+      "at": "2026-12-16T16:51:14.251Z",
+      "date": "2026-12-16",
+      "new_day": "",
+      "note": "Not Packed Today , Sending Sara urgently",
+      "order": "#1217",
+      "reason": "Other: Order Check",
+      "result": "Other: Order Check"
+    },
+    "updatedAt": "2026-12-16T16:51:14.406173Z"
+  },
+  {
+    "id": "i4ri3e580swlmn1mhhwk",
+    "data": {
+      "at": "2026-12-16T16:52:50.604Z",
+      "date": "2026-12-16",
+      "new_day": "",
+      "note": "Return status not updated , contacting sara again for status update return is late , and adding another reminder about the refund being from our side",
+      "order": "#1113-R1",
+      "reason": "Other: Return Check",
+      "result": "Other: Return Check"
+    },
+    "updatedAt": "2026-12-16T16:52:50.7053Z"
+  },
+  {
+    "id": "1exnwrfavdhi47ryf6x2",
+    "data": {
+      "at": "2026-12-16T16:54:16.645Z",
+      "date": "2026-12-16",
+      "new_day": "",
+      "note": "return still in progress , once completed will check with sara",
+      "order": "#1116-R1",
+      "reason": "Other: Return Check",
+      "result": "Other: Return Check"
+    },
+    "updatedAt": "2026-12-16T16:54:16.734493Z"
+  },
+  {
+    "id": "12p0h7sutmj5tp2biwe3",
+    "data": {
+      "at": "2026-12-16T16:55:06.955Z",
+      "date": "2026-12-16",
+      "new_day": "",
+      "note": "not returned to the warehouse yet , watching follow up",
+      "order": "#1139-R1",
+      "reason": "Other: Return Check",
+      "result": "Other: Return Check"
+    },
+    "updatedAt": "2026-12-16T16:55:07.0566Z"
+  },
+  {
+    "id": "goeloi48z3ec93sd67v2",
+    "data": {
+      "at": "2026-12-16T16:55:35.800Z",
+      "date": "2026-12-16",
+      "new_day": "",
+      "note": "not returned to the warehouse yet , watching follow up",
+      "order": "#1165-R1",
+      "reason": "Other: Return Check",
+      "result": "Other: Return Check"
+    },
+    "updatedAt": "2026-12-16T16:55:35.960861Z"
+  },
+  {
+    "id": "95l5jx4tvokqg8yxy053",
+    "data": {
+      "at": "2026-12-16T16:58:10.215Z",
+      "date": "2026-12-16",
+      "new_day": "",
+      "note": "Checked Stock on Shopify , Item not added back",
+      "order": "#1131-EX1",
+      "reason": "Other: Return Check",
+      "result": "Other: Return Check"
+    },
+    "updatedAt": "2026-12-16T16:58:10.326524Z"
+  },
+  {
+    "id": "q2znyexleh3zhnh0uyhn",
+    "data": {
+      "at": "2026-12-17T12:06:30.713Z",
+      "date": "2026-12-17",
+      "new_day": "",
+      "note": "17 Dec: #1199 deleted in Khazenly & Shopify  (KH-ZAMO-09820154) (Not correct Exchange process) ; old pants pickup KH-ZAMO-09820278 failed (courier note \"CST Canceled\"). Exchange re-created as 1173-EX1: delivery KH-ZAMO-09859840",
+      "order": "#1199",
+      "reason": "Other: Return Update",
+      "result": "Other: Return Update"
+    },
+    "updatedAt": "2026-12-17T12:06:30.543705Z"
+  },
+  {
+    "id": "h94wnoy9i1aitdaonq6y",
+    "data": {
+      "at": "2026-12-17T14:32:56.967Z",
+      "date": "2026-12-17",
+      "new_day": "2026-12-19",
+      "note": "Order Re-Scheduled By CST for Saturday , Checking up on the order on Sunday",
+      "order": "#1182",
+      "reason": "Not home",
+      "result": "Reached: new day set"
+    },
+    "updatedAt": "2026-12-17T14:32:56.758159Z"
+  },
+  {
+    "id": "pegvt0pxqub2fachhs7m",
+    "data": {
+      "at": "2026-12-17T14:51:47.001Z",
+      "date": "2026-12-17",
+      "new_day": "",
+      "note": "Order Returned to Fullfilfment Store , Made new order as per CST request , order #1231",
+      "order": "#1125",
+      "reason": "Not home",
+      "result": "Reached: will receive"
+    },
+    "updatedAt": "2026-12-17T14:51:46.773894Z"
+  },
+  {
+    "id": "4b2ckmqi9oly8ux6xpah",
+    "data": {
+      "at": "2026-12-17T14:53:18.700Z",
+      "date": "2026-12-17",
+      "new_day": "",
+      "note": "No Response , Watching Order's Return to completion",
+      "order": "#1153",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-17T14:53:18.5037Z"
+  },
+  {
+    "id": "bg6az4gtreo8of7d166g",
+    "data": {
+      "at": "2026-12-17T14:54:41.226Z",
+      "date": "2026-12-17",
+      "new_day": "",
+      "note": "No Response , Watching Order's Return to completion",
+      "order": "#1143",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-17T14:54:40.998647Z"
+  },
+  {
+    "id": "n5a9pxfxjim0pn7szel6",
+    "data": {
+      "at": "2026-12-17T14:57:44.012Z",
+      "date": "2026-12-17",
+      "new_day": "",
+      "note": "#1158 is still in return to our warehouse , #1212 is not packed yet contacting Sara for follow up",
+      "order": "#1158",
+      "reason": "Other: Order Check",
+      "result": "Other: Order Check"
+    },
+    "updatedAt": "2026-12-17T14:57:43.806818Z"
+  },
+  {
+    "id": "0mp95cb4orwmvu3hsz1g",
+    "data": {
+      "at": "2026-12-17T14:59:43.847Z",
+      "date": "2026-12-17",
+      "new_day": "",
+      "note": "Order still out for Delivery , Monitoring Updates and Status",
+      "order": "#1191",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-17T14:59:43.641921Z"
+  },
+  {
+    "id": "hoo6tmv5ygo5cga67lc7",
+    "data": {
+      "at": "2026-12-17T15:02:03.671Z",
+      "date": "2026-12-17",
+      "new_day": "",
+      "note": "Order Delivery Failed , Monitoring Updates and Status",
+      "order": "#1194",
+      "reason": "Not known yet",
+      "result": "No answer"
+    },
+    "updatedAt": "2026-12-17T15:02:03.464371Z"
+  },
+  {
+    "id": "kdcwdj1heoqokhuf4up6",
+    "data": {
+      "at": "2026-12-17T15:02:31.452Z",
+      "date": "2026-12-17",
+      "new_day": "",
+      "note": "Order Re-Scheduled By CST for Saturday , Checking up on the order on Sunday",
+      "order": "#1185",
+      "reason": "Other: Order Check",
+      "result": "Other: Order Check"
+    },
+    "updatedAt": "2026-12-17T15:02:31.218099Z"
+  },
+  {
+    "id": "bxkk65ztbc91y29zl9h8",
+    "data": {
+      "at": "2026-12-17T15:10:03.680Z",
+      "date": "2026-12-17",
+      "new_day": "",
+      "note": "Order Delivery Failed , Changed Address of CST on Shopify for Re-Order , New Order #1232 , checking #1167 till return to warehouse is complete",
+      "order": "#1167",
+      "reason": "Other: Order Check",
+      "result": "Other: Order Check"
+    },
+    "updatedAt": "2026-12-17T15:10:03.458138Z"
+  },
+  {
+    "id": "1evczxv85e9aly4jp9ai",
+    "data": {
+      "at": "2026-12-17T15:28:31.039Z",
+      "date": "2026-12-17",
+      "new_day": "",
+      "note": "CST Claims that the Item was a bit too small , Checking the Order to till it returns",
+      "order": "#1176",
+      "reason": "Size or fit",
+      "result": "Reached: wants to cancel"
+    },
+    "updatedAt": "2026-12-17T15:28:30.805067Z"
+  },
+  {
+    "id": "pym70krybchwawq1d2ro",
+    "data": {
+      "at": "2026-12-17T15:29:36.235Z",
+      "date": "2026-12-17",
+      "new_day": "",
+      "note": "Return Still in progress",
+      "order": "#1184",
+      "reason": "Other: Order Check",
+      "result": "Other: Order Check"
+    },
+    "updatedAt": "2026-12-17T15:29:36.006649Z"
+  },
+  {
+    "id": "4cqrntu93jh1lw1h1eov",
+    "data": {
+      "at": "2026-12-17T15:33:11.080Z",
+      "date": "2026-12-17",
+      "new_day": "",
+      "note": "#1193 Return in progress , Cancelled Order #1215 , waiting for CST for re-order soon",
+      "order": "#1193",
+      "reason": "Other: Order Check",
+      "result": "Other: Order Check"
+    },
+    "updatedAt": "2026-12-17T15:33:10.868107Z"
+  },
+  {
+    "id": "i3k407yhxvxlb1tu3cw5",
+    "data": {
+      "at": "2026-12-17T15:35:19.959Z",
+      "date": "2026-12-17",
+      "new_day": "",
+      "note": "Monitoring order status until Items are back , no new order from the CST",
+      "order": "#1203",
+      "reason": "Other: Order Check",
+      "result": "Other: Order Check"
+    },
+    "updatedAt": "2026-12-17T15:35:19.730902Z"
+  },
+  {
+    "id": "rfdah7ao50kg4f8n1r29",
+    "data": {
+      "at": "2026-12-17T15:38:04.461Z",
+      "date": "2026-12-17",
+      "new_day": "",
+      "note": "CST is no longer in Egypt , CST cancelled with courier , Awaiting Order Return",
+      "order": "#1197",
+      "reason": "Not home",
+      "result": "Reached: wants to cancel"
+    },
+    "updatedAt": "2026-12-17T15:38:04.430462Z"
+  },
+  {
+    "id": "26uw833atb10523mq473",
+    "data": {
+      "at": "2026-12-17T16:14:20.597Z",
+      "date": "2026-12-17",
+      "new_day": "",
+      "note": "Courier Notes state that the order was declined , CST claims that she didnt refuse and she still wants the order , following up on order status",
+      "order": "#1189",
+      "reason": "Other: No Response towrads courier",
+      "result": "Reached: will receive"
+    },
+    "updatedAt": "2026-12-17T16:14:20.371658Z"
+  },
+  {
+    "id": "eqw821ut7dysc75faibg",
+    "data": {
+      "at": "2026-12-17T16:15:51.735Z",
+      "date": "2026-12-17",
+      "new_day": "",
+      "note": "Courier Notes state that the order was declined , CST claims that she didnt refuse and she still wants the order , following up on order status with Sara for a retry",
+      "order": "#1189",
+      "reason": "Other: No Response towrads courier",
+      "result": "Reached: will receive"
+    },
+    "updatedAt": "2026-12-17T16:15:51.515606Z"
+  },
+  {
+    "id": "bckwzfqnix5f5go6jy6f",
+    "data": {
+      "at": "2026-12-17T16:16:12.924Z",
+      "date": "2026-12-17",
+      "new_day": "",
+      "note": "Waiting to confirm on CST on Dec 18th , Sara informed yesterday about holding order , no update , monitoring order status tommorrow",
+      "order": "#1186",
+      "reason": "Other: Order Status",
+      "result": "Other: Order Status"
+    },
+    "updatedAt": "2026-12-17T16:16:12.901489Z"
+  },
+  {
+    "id": "uuek33137lr76oevh82t",
+    "data": {
+      "at": "2026-12-17T16:17:08.760Z",
+      "date": "2026-12-17",
+      "new_day": "",
+      "note": "All Orders have been re-scheduled by CST to 19/12/2026",
+      "order": "#1183",
+      "reason": "Other: Order Check",
+      "result": "Other: Order Check"
+    },
+    "updatedAt": "2026-12-17T16:17:08.593457Z"
+  },
+  {
+    "id": "135l6nll1oy2nlysmxgj",
+    "data": {
+      "at": "2026-12-17T16:19:01.465Z",
+      "date": "2026-12-17",
+      "new_day": "",
+      "note": "Order still out for Delivery , Monitoring Updates and Status",
+      "order": "#1200",
+      "reason": "Other: Order Check",
+      "result": "Other: Order Check"
+    },
+    "updatedAt": "2026-12-17T16:19:01.232357Z"
+  },
+  {
+    "id": "nmizeby5e3bq6f5jwpq5",
+    "data": {
+      "at": "2026-12-17T16:19:59.472Z",
+      "date": "2026-12-17",
+      "new_day": "",
+      "note": "Order Delivered , No Issues",
+      "order": "#1209",
+      "reason": "Other: Order Check",
+      "result": "Other: Order Check"
+    },
+    "updatedAt": "2026-12-17T16:19:59.250431Z"
+  },
+  {
+    "id": "z836axbxw5znbs06ertq",
+    "data": {
+      "at": "2026-12-17T16:20:53.611Z",
+      "date": "2026-12-17",
+      "new_day": "",
+      "note": "Order Returned and Restocked , Cancelling order on shopify , Agreed with Client to make a new order same items on 19th to reach her on 20th",
+      "order": "#1146",
+      "reason": "Other: Order Check",
+      "result": "Other: Order Check"
+    },
+    "updatedAt": "2026-12-17T16:20:53.38681Z"
+  },
+  {
+    "id": "6mzt73ehxrgchj5cv3r4",
+    "data": {
+      "at": "2026-12-17T16:21:54.672Z",
+      "date": "2026-12-17",
+      "new_day": "",
+      "note": "Close Follow up on Order #1170 , Cycle closed",
+      "order": "#1170",
+      "reason": "Other: Order Check",
+      "result": "Other: Order Check"
+    },
+    "updatedAt": "2026-12-17T16:21:54.45648Z"
+  },
+  {
+    "id": "xf5t453qrcpuvtgment6",
+    "data": {
+      "at": "2026-12-17T16:22:49.664Z",
+      "date": "2026-12-17",
+      "new_day": "",
+      "note": "Return Still in progress since 14th , Sending to Sara Again to check on the Return",
+      "order": "#1120",
+      "reason": "Other: Return Check",
+      "result": "Other: Return Check"
+    },
+    "updatedAt": "2026-12-17T16:22:49.425836Z"
+  },
+  {
+    "id": "cgj6wx73lo2hrjhrhedz",
+    "data": {
+      "at": "2026-12-17T16:30:23.217Z",
+      "date": "2026-12-17",
+      "new_day": "",
+      "note": "Old open parcel policy , Re-ordered for Client order No#1233",
+      "order": "#1162",
+      "reason": "Wanted to open the parcel first",
+      "result": "Reached: wants to cancel"
+    },
+    "updatedAt": "2026-12-17T16:30:22.957479Z"
+  },
+  {
+    "id": "byerwd2114yv1yzfd6fm",
+    "data": {
+      "at": "2026-12-17T16:31:32.779Z",
+      "date": "2026-12-17",
+      "new_day": "",
+      "note": "Confirming on Sara Again and checking the hold up",
+      "order": "#1206",
+      "reason": "Other: Order Check",
+      "result": "Other: Order Check"
+    },
+    "updatedAt": "2026-12-17T16:31:32.540592Z"
+  },
+  {
+    "id": "b4x2xmfpfl4am0vpwrs8",
+    "data": {
+      "at": "2026-12-17T16:32:01.140Z",
+      "date": "2026-12-17",
+      "new_day": "",
+      "note": "Confirming on Sara Again and checking the hold up",
+      "order": "#1217",
+      "reason": "Other: Order Check",
+      "result": "Other: Order Check"
+    },
+    "updatedAt": "2026-12-17T16:32:00.902641Z"
+  },
+  {
+    "id": "lhuyy6dexv36n90363p0",
+    "data": {
+      "at": "2026-12-17T16:33:42.597Z",
+      "date": "2026-12-17",
+      "new_day": "",
+      "note": "Confirming on Sara and checking the hold up",
+      "order": "#1213",
+      "reason": "Other: Order Check",
+      "result": "Other: Order Check"
+    },
+    "updatedAt": "2026-12-17T16:33:42.3552Z"
+  },
+  {
+    "id": "y20ucnx0fw96spgmx3qp",
+    "data": {
+      "at": "2026-12-17T16:34:10.721Z",
+      "date": "2026-12-17",
+      "new_day": "",
+      "note": "#1158 is still in return to our warehouse , #1212 is not packed yet contacting Sara for follow up",
+      "order": "#1212",
+      "reason": "Other: Order Check",
+      "result": "Other: Order Check"
+    },
+    "updatedAt": "2026-12-17T16:34:10.482293Z"
+  },
+  {
+    "id": "qzo9exri5q3axufha0uc",
+    "data": {
+      "at": "2026-12-17T16:37:25.248Z",
+      "date": "2026-12-17",
+      "new_day": "",
+      "note": "not packed yet contacting Sara for follow up",
+      "order": "#1225",
+      "reason": "Other: Order Check",
+      "result": "Other: Order Check"
+    },
+    "updatedAt": "2026-12-17T16:37:25.006139Z"
+  },
+  {
+    "id": "m4ko588nfy1nd9eoa0cz",
+    "data": {
+      "at": "2026-12-17T16:38:43.514Z",
+      "date": "2026-12-17",
+      "new_day": "",
+      "note": "Stop Follow up order cancelled on khazenly and on shopify",
+      "order": "#1215",
+      "reason": "Other: Issue with quality",
+      "result": "Reached: wants to cancel"
+    },
+    "updatedAt": "2026-12-17T16:38:43.287511Z"
+  },
+  {
+    "id": "bmvw823s52dmiuo1eynr",
+    "data": {
+      "at": "2026-12-17T16:40:32.996Z",
+      "date": "2026-12-17",
+      "new_day": "",
+      "note": "#1120/#1119 Return still in progress , Holding #1204 Till further update",
+      "order": "#1204",
+      "reason": "Other: Order Check",
+      "result": "Other: Order Check"
+    },
+    "updatedAt": "2026-12-17T16:40:32.825793Z"
+  },
+  {
+    "id": "qxr70lm2d0ftdat18jnh",
+    "data": {
+      "at": "2026-12-17T16:41:38.437Z",
+      "date": "2026-12-17",
+      "new_day": "",
+      "note": "Still no update checking back with Sara",
+      "order": "#1113-R1",
+      "reason": "Other: Return Check",
+      "result": "Other: Return Check"
+    },
+    "updatedAt": "2026-12-17T16:41:38.211533Z"
+  },
+  {
+    "id": "uq7g2ekjz3zo680ucj8z",
+    "data": {
+      "at": "2026-12-17T16:42:04.584Z",
+      "date": "2026-12-17",
+      "new_day": "",
+      "note": "Return Check · return still in progress , once completed will check with sara",
+      "order": "#1116-R1",
+      "reason": "Other: Return Check",
+      "result": "Other: Return Check"
+    },
+    "updatedAt": "2026-12-17T16:42:04.372125Z"
+  },
+  {
+    "id": "oiicc0pj3xo12iow9mfn",
+    "data": {
+      "at": "2026-12-17T16:42:58.002Z",
+      "date": "2026-12-17",
+      "new_day": "",
+      "note": "Return still in progress",
+      "order": "#1159-R1",
+      "reason": "Other: Return Check",
+      "result": "Other: Return Check"
+    },
+    "updatedAt": "2026-12-17T16:42:57.764121Z"
+  },
+  {
+    "id": "1kqamsu7mr0vr6cwu619",
+    "data": {
+      "at": "2026-12-17T16:43:23.889Z",
+      "date": "2026-12-17",
+      "new_day": "",
+      "note": "not returned to the warehouse yet , watching follow up",
+      "order": "#1139-R1",
+      "reason": "Other: Return Check",
+      "result": "Other: Return Check"
+    },
+    "updatedAt": "2026-12-17T16:43:23.658461Z"
+  },
+  {
+    "id": "z90ozzpzuvajq74nsygs",
+    "data": {
+      "at": "2026-12-17T16:43:55.788Z",
+      "date": "2026-12-17",
+      "new_day": "",
+      "note": "not returned to the warehouse yet , watching follow up",
+      "order": "#1165-R1",
+      "reason": "Other: Return Check",
+      "result": "Other: Return Check"
+    },
+    "updatedAt": "2026-12-17T16:43:55.674057Z"
+  },
+  {
+    "id": "y3l3oc1x37kzfjvhcg6d",
+    "data": {
+      "at": "2026-12-17T16:45:31.685Z",
+      "date": "2026-12-17",
+      "new_day": "",
+      "note": "Return Complete , Following up on Refund",
+      "order": "#1157-R1",
+      "reason": "Other: Return Check",
+      "result": "Other: Return Check"
+    },
+    "updatedAt": "2026-12-17T16:45:31.435754Z"
+  },
+  {
+    "id": "qt2kkvyyu3jw5y3o2lp8",
+    "data": {
+      "at": "2026-12-17T16:47:22.006Z",
+      "date": "2026-12-17",
+      "new_day": "",
+      "note": "not returned to the warehouse yet , follow up on refund as well as CST requesting Screenshot from the refund once processed",
+      "order": "#1165-R1",
+      "reason": "Other: Return Check",
+      "result": "Other: Return Check"
+    },
+    "updatedAt": "2026-12-17T16:47:21.759647Z"
+  }
+]
